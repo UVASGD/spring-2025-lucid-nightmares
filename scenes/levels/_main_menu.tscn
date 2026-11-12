@@ -43,21 +43,47 @@ grow_vertical = 2
 
 [node name="PlayButton" type="TextureButton" parent="VBoxContainer"]
 layout_mode = 2
+focus_neighbor_right = NodePath("../CreditsButton")
+focus_neighbor_bottom = NodePath("../CreditsButton")
+focus_next = NodePath("../CreditsButton")
 texture_normal = ExtResource("1_2a5y1")
 texture_pressed = ExtResource("2_gaff6")
 texture_hover = ExtResource("2_gaff6")
+texture_focused = ExtResource("2_gaff6")
 
 [node name="CreditsButton" type="TextureButton" parent="VBoxContainer"]
 layout_mode = 2
+focus_neighbor_left = NodePath("../PlayButton")
+focus_neighbor_top = NodePath("../PlayButton")
+focus_neighbor_right = NodePath("../QuitButton")
+focus_neighbor_bottom = NodePath("../QuitButton")
+focus_next = NodePath("../QuitButton")
+focus_previous = NodePath("../PlayButton")
 texture_normal = ExtResource("3_7pdoo")
 texture_pressed = ExtResource("4_km8mu")
 texture_hover = ExtResource("4_km8mu")
+texture_focused = ExtResource("4_km8mu")
 
 [node name="QuitButton" type="TextureButton" parent="VBoxContainer"]
 layout_mode = 2
+focus_neighbor_left = NodePath("../CreditsButton")
+focus_neighbor_top = NodePath("../CreditsButton")
+focus_previous = NodePath("../CreditsButton")
 texture_normal = ExtResource("5_2quog")
 texture_pressed = ExtResource("6_5nabc")
 texture_hover = ExtResource("6_5nabc")
+texture_focused = ExtResource("6_5nabc")
+
+[node name="FocusStart" type="Control" parent="VBoxContainer"]
+editor_description = "A dummy node that gets focus when first set, allowing the menu to quickly enable focus if used"
+layout_mode = 2
+focus_neighbor_left = NodePath("../PlayButton")
+focus_neighbor_top = NodePath("../PlayButton")
+focus_neighbor_right = NodePath("../PlayButton")
+focus_neighbor_bottom = NodePath("../PlayButton")
+focus_next = NodePath("../PlayButton")
+focus_previous = NodePath("../PlayButton")
+focus_mode = 2
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
 stream = ExtResource("10_35a43")

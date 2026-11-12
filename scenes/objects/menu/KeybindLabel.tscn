@@ -1,0 +1,33 @@
+[gd_scene load_steps=2 format=3 uid="uid://cah3ymasbiblv"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_8rai2"]
+font_size = 24
+
+[node name="KeybindLabel" type="HBoxContainer"]
+offset_right = 186.0
+offset_bottom = 23.0
+
+[node name="TextPreceeding" type="Label" parent="."]
+layout_mode = 2
+text = "
+"
+
+[node name="Border" type="MarginContainer" parent="."]
+layout_mode = 2
+theme_override_constants/margin_left = 1
+theme_override_constants/margin_top = 1
+theme_override_constants/margin_right = 1
+theme_override_constants/margin_bottom = 1
+
+[node name="Icon" type="Label" parent="Border"]
+layout_mode = 2
+size_flags_vertical = 1
+text = "
+"
+label_settings = SubResource("LabelSettings_8rai2")
+
+[node name="TextFollowing" type="Label" parent="."]
+layout_mode = 2
+
+[node name="KeybindLabel" type="Control" parent="."]
+layout_mode = 2

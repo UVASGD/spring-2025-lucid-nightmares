@@ -19,6 +19,8 @@ var audioPlayerNormal: AudioStreamPlayer = null
 var audioPlayerHot: AudioStreamPlayer = null
 var audioPlayerCold: AudioStreamPlayer = null
 
+@onready var keybindManager = $KeybindManager
+
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	if initialScene: loadScene(initialScene)

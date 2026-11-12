@@ -1,9 +1,12 @@
-[gd_scene load_steps=7 format=3 uid="uid://chn82e6ce6ssa"]
+[gd_scene load_steps=10 format=3 uid="uid://chn82e6ce6ssa"]
 
 [ext_resource type="Script" path="res://scripts/the_credits.gd" id="1_p2cv1"]
+[ext_resource type="PackedScene" uid="uid://cah3ymasbiblv" path="res://scenes/objects/menu/KeybindLabel.tscn" id="2_2xxlo"]
 [ext_resource type="Texture2D" uid="uid://cg6ed6e6lmjx1" path="res://assets/menu/titleyellow.png" id="2_n7iew"]
 [ext_resource type="Texture2D" uid="uid://mfpnwoembgb2" path="res://assets/menu/title.png" id="2_oot2p"]
+[ext_resource type="Script" path="res://scripts/keybind_manager.gd" id="2_q5ewv"]
 [ext_resource type="Texture2D" uid="uid://dicq6xskcbce5" path="res://assets/menu/titlehover.png" id="3_2gviv"]
+[ext_resource type="Script" path="res://scenes/objects/menu/keybind_label.gd" id="3_hn036"]
 [ext_resource type="AudioStream" uid="uid://dsp3dco0skibj" path="res://assets/Sounds/music/Credits.mp3" id="5_nsfbh"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_1lotd"]
@@ -12,9 +15,15 @@ font_size = 32
 [node name="Credits" type="Node2D"]
 script = ExtResource("1_p2cv1")
 
+[node name="KeybindLabel" parent="." instance=ExtResource("2_2xxlo")]
+script = ExtResource("3_hn036")
+text = "Press %kb again to quit to title screen"
+action = "Quit"
+
 [node name="QuitLabel" type="Label" parent="."]
 offset_right = 40.0
 offset_bottom = 23.0
+script = ExtResource("2_q5ewv")
 
 [node name="CanvasLayer2" type="CanvasLayer" parent="."]
 layer = 2

@@ -4,8 +4,9 @@ const konami = ["Up", "Up", "Down", "Down", "Left", "Right", "Left", "Right", "B
 var konamiProgress = 0
 var playground = load("uid://bxsl34nbkakxj")
 var main_menu = load("uid://c0tvrj084xnrs")
+@onready var gameContainer = GameContainer.get_game_container(get_tree())
 @onready var credits = $MarginContainer
-@onready var quitLabel = $QuitLabel
+@onready var quitLabel = $KeybindLabel
 
 @export var scrollTime = 35
 
@@ -38,9 +39,9 @@ func _process(_delta):
 			var tween = create_tween()
 			tween.tween_property($CanvasLayer2/FadeRect, "modulate:a", 1.0, 0.5)
 			await get_tree().create_timer(0.5).timeout
-			GameContainer.get_game_container(get_tree()).loadScene(title)
+			gameContainer.loadScene(title)
 		else:
-			quitLabel.text = "Press Esc again to quit to title screen"
+			quitLabel.visible = true
 			get_tree().create_timer(3).timeout.connect(resetQuit)
 		
 
@@ -49,10 +50,10 @@ func resetQuit():
 	quitLabel.text = ""
 
 func _input(event: InputEvent) -> void:
-	if event is InputEventKey and event.is_pressed():
+	if event.is_pressed() and event is InputEventKey:
 		var action_name = event.as_text_key_label()
 		if action_name == konami[konamiProgress]:
-			konamiProgress += 1
+			konamiProgress += 1	
 			if konamiProgress == konami.size():
 				PlayerGlobalVars.respawnPoint = Vector2.ZERO
 				PlayerGlobalVars.firstLoad = true

@@ -5,6 +5,7 @@ var credits = preload("uid://chn82e6ce6ssa") # credit scene
 var gameContainer = preload("uid://ck1iqje3v7oa4")
 @onready var audioPlayer = $AudioStreamPlayer
 @onready var fadeRect = $FadeRect
+@onready var focusStart = $VBoxContainer/FocusStart
 
 
 # Called when the node enters the scene tree for the first time.
@@ -12,6 +13,8 @@ func _ready() -> void:
 	fadeRect.visible = true
 	var tween = create_tween()
 	tween.tween_property(fadeRect, "modulate", Color(1, 1, 1, 0), 1.0)
+	focusStart.grab_focus.call_deferred()
+	
 
 
 func _on_play_button_pressed() -> void:
