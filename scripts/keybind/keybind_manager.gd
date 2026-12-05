@@ -11,13 +11,23 @@ var resources = {
 }
 # KeybindTypes: Dictionary[String: String]
 var resource_dict: Dictionary = {}
+# InputAction : [ KeybindType : KeybindName ]
 # Dictionary[String: Dictionary[KeybindTypes: String]]
-var selected_keys: Array[Dictionary] = []
+var selected_keys: Dictionary = {}
 
-var input_actions: Array[StringName] = []
+var input_actions: Array[String] = []
 
-func _init():
-	_setup_resource_dict()
+func _setup_input_map():
+	input_actions = []
+	for prop in ProjectSettings.get_property_list():
+		var name: String = prop.get("name", "")
+		if not name.begins_with('input/'):
+			continue
+		name = name.trim_prefix('input/')
+		if name.begins_with("ui") or name.begins_with("spacial") or input_actions.has(name):
+			continue
+		input_actions.append(name)
+	input_actions.sort()
 
 func _setup_resource_dict():
 	for mode in resources.keys():
@@ -25,33 +35,37 @@ func _setup_resource_dict():
 		if json == null or typeof(json.data) != TYPE_DICTIONARY:
 			continue
 		resource_dict[mode] = json.data as Dictionary
-	input_actions = []
-	for action in InputMap.get_actions():
-		if not action.begins_with("ui"):
-			input_actions.append(action)
+	input_actions = _setup_input_map()
 	notify_property_list_changed()
 
 func _get_property_list():
-	if not Engine.is_editor_hint():
-		return
 	var properties: Array[Dictionary] = []
-	var inputs_type_str = "%d/%d:%s" % [TYPE_INT, PROPERTY_HINT_ENUM, ",".join(input_actions)]
-	var keys_type_str = "%d/%d:%s" % [TYPE_INT, PROPERTY_HINT_ENUM, ",".join(resource_dict.keys())]
-	var dict_type_str = "%d/%d:%s;%s" % [TYPE_STRING, PROPERTY_HINT_TYPE_STRING, inputs_type_str, keys_type_str]
-	properties.append({
-		"name": "selected_keys",
-		"type": TYPE_STRING,
-		"usage": PROPERTY_USAGE_DEFAULT, 
-		"hint": PROPERTY_HINT_ARRAY_TYPE,
-		"hint_string": dict_type_str
-	})
+	for i in range(len(input_actions)):
+		properties.append({
+			"name": input_actions[i],
+			"type": TYPE_NIL,
+			"usage": PROPERTY_USAGE_GROUP
+		})
+		for j in len(KeybindTypes):
+			properties.append({
+				"name": KeybindTypes.keys()[j],
+				"type": TYPE_STRING,
+				"usage": PROPERTY_USAGE_DEFAULT, 
+				"hint": PROPERTY_HINT_ENUM,
+				"hint_string": ",".join(resource_dict[j].keys())
+			})
 	return properties
 
 func _get(property):
-	if property == "selected_keys":
-		return selected_keys
+	var path = property.split("/")
+	if len(path) == 2 and path[0] in input_actions and path[1] in KeybindTypes.keys():
+		if path[0] in selected_keys:
+			return selected_keys[path[0]][path[1]]
 
 func _set(property, value):
-	if property == "selected_keys":
-		selected_keys = value
-	 #@export_custom(PROPERTY_HINT_INPUT_NAME) var my_input
+	var path = property.split("/")
+	if len(path) == 2 and path[0] in input_actions and path[1] in KeybindTypes.keys():
+		selected_keys[path[0]][path[1]] = value
+
+func _init():
+	_setup_resource_dict()
