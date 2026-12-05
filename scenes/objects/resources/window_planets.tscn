@@ -1,6 +1,6 @@
 [gd_scene load_steps=6 format=3 uid="uid://brotysyfle1aw"]
 
-[ext_resource type="Script" uid="uid://bhf33f7gqotli" path="res://scripts/window_planets.gd" id="1_cy37f"]
+[ext_resource type="Script" path="res://scripts/window_planets.gd" id="1_cy37f"]
 [ext_resource type="Texture2D" uid="uid://6rs5ou1eb0kn" path="res://assets/final-area/Planets/Lava_40masked.png" id="1_yjkey"]
 [ext_resource type="Texture2D" uid="uid://b1c66d4h2camm" path="res://assets/final-area/Planets/Ice_40masked.png" id="2_w0efg"]
 [ext_resource type="Texture2D" uid="uid://dyj52jwxt0jf3" path="res://assets/final-area/Planets/Ice_16.png" id="3_tmncn"]

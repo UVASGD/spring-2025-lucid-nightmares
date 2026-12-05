@@ -1,6 +1,6 @@
 [gd_scene load_steps=6 format=3 uid="uid://c1m0obtdemrgq"]
 
-[ext_resource type="Script" uid="uid://t21bt5o84ee" path="res://scripts/shadow.gd" id="1_8mhxm"]
+[ext_resource type="Script" path="res://scripts/shadow.gd" id="1_8mhxm"]
 [ext_resource type="Texture2D" uid="uid://dbmf5gknl3out" path="res://assets/shadow.png" id="2_s61ct"]
 [ext_resource type="PackedScene" uid="uid://cxh7i4lobt6gx" path="res://scenes/systems/telekinetic_controller.tscn" id="3_7w681"]
 [ext_resource type="PackedScene" uid="uid://df73nfep6qcjo" path="res://scenes/systems/resources/marker.tscn" id="4_2u8au"]

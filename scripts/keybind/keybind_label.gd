@@ -1,6 +1,6 @@
 extends Control
 @export var text: String
-@export var my_test : float
+@export  var my_test : KeybindDropdown
 
 func _init() -> void:
 	for info in get_property_list():

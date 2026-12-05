@@ -1,11 +1,11 @@
 [gd_scene load_steps=9 format=3 uid="uid://dso8k56im7m0b"]
 
-[ext_resource type="Script" uid="uid://cafwitgf0qd36" path="res://scenes/cut/joiner.gd" id="1_6w8gt"]
+[ext_resource type="Script" path="res://scenes/cut/joiner.gd" id="1_6w8gt"]
 
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_w63c2"]
 
 [sub_resource type="Curve" id="Curve_8mw7v"]
-_limits = [0.99, 1.0, 0.0, 1.0]
+min_value = 0.99
 
 [sub_resource type="CurveTexture" id="CurveTexture_5im4u"]
 width = 32

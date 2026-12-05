@@ -1,6 +1,6 @@
 [gd_scene load_steps=8 format=3 uid="uid://cf0l6trf1ldnm"]
 
-[ext_resource type="Script" uid="uid://bansxbc1v1b1f" path="res://scripts/train_posters.gd" id="1_s6fkw"]
+[ext_resource type="Script" path="res://scripts/train_posters.gd" id="1_s6fkw"]
 [ext_resource type="Texture2D" uid="uid://bpyqv6lomg70s" path="res://assets/train/Subway_Interior_v6.png" id="2_83q1y"]
 [ext_resource type="Texture2D" uid="uid://bgmymsgwvmjip" path="res://assets/train/Library_Posterv3.png" id="3_eynxy"]
 [ext_resource type="Texture2D" uid="uid://2qfjx4hbvouo" path="res://assets/train/Platform_Posterv3.png" id="4_mcrri"]

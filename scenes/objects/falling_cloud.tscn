@@ -1,6 +1,6 @@
 [gd_scene load_steps=7 format=3 uid="uid://chiiysjo7i0mg"]
 
-[ext_resource type="Script" uid="uid://dv3ywj4w8noph" path="res://scripts/falling_cloud.gd" id="1_dw0um"]
+[ext_resource type="Script" path="res://scripts/falling_cloud.gd" id="1_dw0um"]
 [ext_resource type="Texture2D" uid="uid://b6ckxroode80k" path="res://assets/tileset/subway/tilemapVer7.png" id="2_fl4dk"]
 [ext_resource type="PackedScene" uid="uid://cyscxiv4f52ca" path="res://scenes/systems/resources/surface_material.tscn" id="3_ki1gf"]
 

@@ -1,6 +1,6 @@
 [gd_scene load_steps=27 format=4 uid="uid://x7fe4tpfi55b"]
 
-[ext_resource type="Script" uid="uid://d1yj5fmvnc63o" path="res://scripts/level.gd" id="1_236jl"]
+[ext_resource type="Script" path="res://scripts/level.gd" id="1_236jl"]
 [ext_resource type="TileSet" uid="uid://cpx6x6cdsa2yu" path="res://assets/tileset/hiddenborder/hiddenborder.tres" id="2_vpt5s"]
 [ext_resource type="TileSet" uid="uid://dbesvvhuhnn2o" path="res://assets/tileset/master_tileset.tres" id="3_xnm8c"]
 [ext_resource type="PackedScene" uid="uid://ko5ephyjr58k" path="res://scenes/objects/lectern.tscn" id="4_adfq1"]

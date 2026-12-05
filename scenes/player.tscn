@@ -1,6 +1,6 @@
 [gd_scene load_steps=21 format=3 uid="uid://cwsep6ctbelnx"]
 
-[ext_resource type="Script" uid="uid://b3r7lfp36g6be" path="res://scripts/player.gd" id="1_srlfy"]
+[ext_resource type="Script" path="res://scripts/player.gd" id="1_srlfy"]
 [ext_resource type="Texture2D" uid="uid://bsx8mgluau0cn" path="res://assets/player/idle.png" id="2_bst6x"]
 [ext_resource type="Texture2D" uid="uid://bacpftktg7kun" path="res://assets/player/walk1.png" id="3_2hk6m"]
 [ext_resource type="Texture2D" uid="uid://bw82ofnksohq" path="res://assets/player/walk2.png" id="4_jv3mj"]
@@ -11,7 +11,7 @@
 [ext_resource type="Texture2D" uid="uid://cin6oia37mhrp" path="res://assets/player/walk7.png" id="9_uk1gw"]
 [ext_resource type="Texture2D" uid="uid://cyly61w3u30yq" path="res://assets/player/walk8.png" id="10_ksv7l"]
 [ext_resource type="PackedScene" uid="uid://bxojtkayb1nhy" path="res://scenes/objects/hurt_box.tscn" id="11_ba76o"]
-[ext_resource type="Script" uid="uid://vderxorcu3yi" path="res://scripts/respawn_controller.gd" id="12_h8m74"]
+[ext_resource type="Script" path="res://scripts/respawn_controller.gd" id="12_h8m74"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_4n1jq"]
 animations = [{
@@ -111,9 +111,9 @@ tracks/0/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_0o7rc"]
 _data = {
-&"RESET": SubResource("Animation_gbok6"),
-&"fadeIn": SubResource("Animation_w7wsp"),
-&"fadeout": SubResource("Animation_nlt86")
+"RESET": SubResource("Animation_gbok6"),
+"fadeIn": SubResource("Animation_w7wsp"),
+"fadeout": SubResource("Animation_nlt86")
 }
 
 [node name="Player" type="CharacterBody2D"]

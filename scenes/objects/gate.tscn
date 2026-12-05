@@ -1,6 +1,6 @@
 [gd_scene load_steps=5 format=3 uid="uid://dpqduuqbad85j"]
 
-[ext_resource type="Script" uid="uid://ctbnd3idy6eri" path="res://scripts/gate.gd" id="1_p7nt8"]
+[ext_resource type="Script" path="res://scripts/gate.gd" id="1_p7nt8"]
 [ext_resource type="Texture2D" uid="uid://ceiibubgd3slg" path="res://assets/doorgate.png" id="2_xcm12"]
 [ext_resource type="PackedScene" uid="uid://w6g47wn7jgwu" path="res://scenes/systems/interact_controller.tscn" id="3_xa3o0"]
 

@@ -1,6 +1,6 @@
 [gd_scene load_steps=9 format=3 uid="uid://b484elec4hdto"]
 
-[ext_resource type="Script" uid="uid://dgltlpxadnm6w" path="res://scripts/checkpoint.gd" id="1_7fqww"]
+[ext_resource type="Script" path="res://scripts/checkpoint.gd" id="1_7fqww"]
 [ext_resource type="Texture2D" uid="uid://dcdjo38j2c748" path="res://assets/checkpoint/Checkpoint1.png" id="2_6cktn"]
 [ext_resource type="Texture2D" uid="uid://cos3fmmrimdlo" path="res://assets/checkpoint/Checkpoint2.png" id="3_r33kc"]
 [ext_resource type="Texture2D" uid="uid://dmnptr7en620k" path="res://assets/checkpoint/Checkpoint3.png" id="4_uyxpr"]

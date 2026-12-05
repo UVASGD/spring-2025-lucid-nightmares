@@ -1,6 +1,6 @@
 [gd_scene load_steps=5 format=3 uid="uid://dhj35qgxqpkna"]
 
-[ext_resource type="Script" uid="uid://bijlewqel0rlf" path="res://scripts/path_moving_platform.gd" id="1_kxrev"]
+[ext_resource type="Script" path="res://scripts/path_moving_platform.gd" id="1_kxrev"]
 [ext_resource type="Texture2D" uid="uid://cujud4bq55vn2" path="res://assets/platform.png" id="2_jo2px"]
 [ext_resource type="PackedScene" uid="uid://cyscxiv4f52ca" path="res://scenes/systems/resources/surface_material.tscn" id="3_m5cg4"]
 

@@ -1,6 +1,6 @@
 [gd_scene load_steps=12 format=3 uid="uid://m7jaqa3msxgu"]
 
-[ext_resource type="Script" uid="uid://dfg3h3xq1myij" path="res://scripts/spring.gd" id="1_wlgta"]
+[ext_resource type="Script" path="res://scripts/spring.gd" id="1_wlgta"]
 [ext_resource type="Texture2D" uid="uid://cuminqeywaxt" path="res://assets/spring/Bounce_Modern-1.png" id="2_86lo6"]
 [ext_resource type="Texture2D" uid="uid://daxoi5tg6kfvo" path="res://assets/spring/Bounce_Modern-2.png" id="3_rod3l"]
 [ext_resource type="Texture2D" uid="uid://twc3m4370ekl" path="res://assets/spring/Bounce_Modern-3.png" id="4_y4poq"]

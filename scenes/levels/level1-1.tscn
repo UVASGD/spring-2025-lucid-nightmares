@@ -2,7 +2,7 @@
 
 [ext_resource type="TileSet" uid="uid://cpx6x6cdsa2yu" path="res://assets/tileset/hiddenborder/hiddenborder.tres" id="1_2powy"]
 [ext_resource type="PackedScene" uid="uid://dpqduuqbad85j" path="res://scenes/objects/gate.tscn" id="1_4lajo"]
-[ext_resource type="Script" uid="uid://d1yj5fmvnc63o" path="res://scripts/level.gd" id="1_31gwc"]
+[ext_resource type="Script" path="res://scripts/level.gd" id="1_31gwc"]
 [ext_resource type="PackedScene" uid="uid://dl8qa5dlw1gg6" path="res://scenes/objects/telekinetic_free_death_tile.tscn" id="1_31132"]
 [ext_resource type="PackedScene" uid="uid://e4kofdssxqyr" path="res://scenes/objects/telekinetic_free_ghost_tile.tscn" id="1_cs2yh"]
 [ext_resource type="AudioStream" uid="uid://52wwbyse7n03" path="res://assets/Sounds/music/libraryold.mp3" id="2_ae8mp"]
@@ -23,11 +23,11 @@
 [ext_resource type="PackedScene" uid="uid://b7aryggp13wcs" path="res://scenes/objects/wood_tween_moving_platform.tscn" id="16_gbs1a"]
 [ext_resource type="PackedScene" uid="uid://ko5ephyjr58k" path="res://scenes/objects/lectern.tscn" id="18_0glnf"]
 [ext_resource type="PackedScene" uid="uid://dkg4a7nhqw07g" path="res://scenes/objects/boulder.tscn" id="18_gvpoa"]
-[ext_resource type="Script" uid="uid://dpl5dk5qf5hmq" path="res://scripts/teleTutorialLabel.gd" id="19_3uktq"]
+[ext_resource type="Script" path="res://scripts/teleTutorialLabel.gd" id="19_3uktq"]
 [ext_resource type="Texture2D" uid="uid://b0vrcjda7l1u1" path="res://assets/bg/Area_1_Backgroundv4_DoubleWide.png" id="21_7wtoi"]
 [ext_resource type="Texture2D" uid="uid://d25emvk775ww6" path="res://assets/bg/Area_1_Bannisterv3_DoubleWide.png" id="22_beajw"]
 [ext_resource type="PackedScene" uid="uid://c5fwpb217arma" path="res://scenes/objects/telekinetic_free_tile.tscn" id="22_eibaf"]
-[ext_resource type="Script" uid="uid://cxn08rpfdfmh0" path="res://scripts/camera_override_area.gd" id="23_u7af2"]
+[ext_resource type="Script" path="res://scripts/camera_override_area.gd" id="23_u7af2"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_gvexb"]
 font_color = Color(0.733121, 0.486704, 0.412033, 1)

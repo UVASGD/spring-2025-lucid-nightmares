@@ -14,7 +14,7 @@ use_colors = true
 mesh = SubResource("QuadMesh_q6qmf")
 
 [sub_resource type="Curve" id="Curve_adt7v"]
-_limits = [0.99, 1.0, 0.0, 1.0]
+min_value = 1.0
 bake_resolution = 1
 
 [sub_resource type="CurveTexture" id="CurveTexture_53ddk"]

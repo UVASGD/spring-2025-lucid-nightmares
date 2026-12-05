@@ -23,7 +23,6 @@ allow_system_fallback=true
 force_autohinter=false
 hinting=2
 subpixel_positioning=2
-keep_rounding_remainders=true
 oversampling=0.0
 Fallbacks=null
 fallbacks=[Resource("res://assets/menu/fonts/PixelifySans-VariableFont_wght.ttf")]

@@ -1,6 +1,6 @@
 [gd_scene load_steps=6 format=3 uid="uid://bucot3icjqqvd"]
 
-[ext_resource type="Script" uid="uid://ds2e601vkk42p" path="res://scripts/start_elevator.gd" id="2_47s4x"]
+[ext_resource type="Script" path="res://scripts/start_elevator.gd" id="2_47s4x"]
 [ext_resource type="Texture2D" uid="uid://hcmoha8s6ufe" path="res://assets/elevator/elevator l1.png" id="2_ei7ie"]
 
 [sub_resource type="Animation" id="Animation_ld8v4"]
@@ -53,8 +53,8 @@ tracks/1/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_cexcm"]
 _data = {
-&"RESET": SubResource("Animation_ld8v4"),
-&"open": SubResource("Animation_585bk")
+"RESET": SubResource("Animation_ld8v4"),
+"open": SubResource("Animation_585bk")
 }
 
 [node name="StartElevator" type="Node2D"]
