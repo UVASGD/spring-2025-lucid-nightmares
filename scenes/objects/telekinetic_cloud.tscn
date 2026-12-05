@@ -1,7 +1,7 @@
 [gd_scene load_steps=7 format=3 uid="uid://b1pd47r6kg8s1"]
 
 [ext_resource type="Texture2D" uid="uid://brro7nlmfxvl8" path="res://assets/cloud32x16.png" id="1_68idv"]
-[ext_resource type="Script" path="res://scripts/telekinetic_cloud.gd" id="1_et84a"]
+[ext_resource type="Script" uid="uid://c7smb0htcnfgu" path="res://scripts/telekinetic_cloud.gd" id="1_et84a"]
 [ext_resource type="PackedScene" uid="uid://cxh7i4lobt6gx" path="res://scenes/systems/telekinetic_controller.tscn" id="3_ywel2"]
 [ext_resource type="PackedScene" uid="uid://df73nfep6qcjo" path="res://scenes/systems/resources/marker.tscn" id="4_kafs6"]
 

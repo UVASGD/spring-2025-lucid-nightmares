@@ -1,6 +1,6 @@
 [gd_scene load_steps=6 format=3 uid="uid://xhbyfkdwudvy"]
 
-[ext_resource type="Script" path="res://scripts/tween_moving_platform.gd" id="1_xwv7p"]
+[ext_resource type="Script" uid="uid://dbq7ktm4xpr0p" path="res://scripts/tween_moving_platform.gd" id="1_xwv7p"]
 [ext_resource type="Texture2D" uid="uid://cujud4bq55vn2" path="res://assets/platform.png" id="2_4fuwh"]
 [ext_resource type="PackedScene" uid="uid://cyscxiv4f52ca" path="res://scenes/systems/resources/surface_material.tscn" id="3_58a51"]
 [ext_resource type="AudioStream" uid="uid://ch26ip3imptnq" path="res://assets/Sounds/wood moving.mp3" id="4_lu55i"]

@@ -1,6 +1,6 @@
 [gd_scene load_steps=7 format=3 uid="uid://f47kx8sddfs4"]
 
-[ext_resource type="Script" path="res://scripts/end_bed.gd" id="1_nksiy"]
+[ext_resource type="Script" uid="uid://6gkhgg8l6mjl" path="res://scripts/end_bed.gd" id="1_nksiy"]
 [ext_resource type="Texture2D" uid="uid://cullxkxp1djdm" path="res://assets/bed.png" id="2_ca3sg"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4xbdm"]
@@ -73,8 +73,8 @@ tracks/2/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_3eh4d"]
 _data = {
-"RESET": SubResource("Animation_hmuiw"),
-"end": SubResource("Animation_celxu")
+&"RESET": SubResource("Animation_hmuiw"),
+&"end": SubResource("Animation_celxu")
 }
 
 [node name="EndBed" type="Node2D"]

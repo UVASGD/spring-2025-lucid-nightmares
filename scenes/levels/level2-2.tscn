@@ -1,7 +1,7 @@
 [gd_scene load_steps=40 format=4 uid="uid://cppf46rf1fqnw"]
 
 [ext_resource type="TileSet" uid="uid://cpx6x6cdsa2yu" path="res://assets/tileset/hiddenborder/hiddenborder.tres" id="1_00s1v"]
-[ext_resource type="Script" path="res://scripts/level.gd" id="1_714s2"]
+[ext_resource type="Script" uid="uid://d1yj5fmvnc63o" path="res://scripts/level.gd" id="1_714s2"]
 [ext_resource type="AudioStream" uid="uid://brpti3q702rdg" path="res://assets/Sounds/music/Subway 2.mp3" id="2_2wk5k"]
 [ext_resource type="TileSet" uid="uid://dbesvvhuhnn2o" path="res://assets/tileset/master_tileset.tres" id="2_rtrf5"]
 [ext_resource type="PackedScene" uid="uid://cwsep6ctbelnx" path="res://scenes/player.tscn" id="3_cunck"]
@@ -24,7 +24,7 @@
 [ext_resource type="Texture2D" uid="uid://c3ipvhqm7uuq4" path="res://assets/train/Subway_Interior.png" id="17_37pgf"]
 [ext_resource type="Texture2D" uid="uid://ccfl406dqjhnt" path="res://assets/train/suitcase/SuitcasetallXtreme.png" id="18_2bwxj"]
 [ext_resource type="Texture2D" uid="uid://b4kicfkrs4v2e" path="res://assets/tileset/subway/area2_platform.tres" id="18_tefqm"]
-[ext_resource type="Script" path="res://scripts/damage_box.gd" id="20_h7msg"]
+[ext_resource type="Script" uid="uid://1c251ims2jiy" path="res://scripts/damage_box.gd" id="20_h7msg"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hgubd"]
 size = Vector2(3350.5, 248)

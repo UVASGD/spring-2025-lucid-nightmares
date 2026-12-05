@@ -1,15 +1,14 @@
 [gd_scene load_steps=3 format=3 uid="uid://cah3ymasbiblv"]
 
-[ext_resource type="Script" path="res://scripts/keybind/keybind_label.gd" id="1_2ypjv"]
+[ext_resource type="Script" uid="uid://wwo18cnld5nb" path="res://scripts/keybind/keybind_label.gd" id="1_2ypjv"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_8rai2"]
 font_size = 24
 
-[node name="KeybindLabel" type="HBoxContainer" node_paths=PackedStringArray("my_test")]
+[node name="KeybindLabel" type="HBoxContainer"]
 offset_right = 186.0
 offset_bottom = 23.0
 script = ExtResource("1_2ypjv")
-my_test = [null]
 
 [node name="TextPreceeding" type="Label" parent="."]
 layout_mode = 2

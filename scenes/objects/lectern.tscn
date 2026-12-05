@@ -2,7 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://dj5lmh776yg6n" path="res://assets/lectern.png" id="1_xh4j5"]
 [ext_resource type="Texture2D" uid="uid://d4vnkcckuah6" path="res://assets/lecternwithbook.png" id="2_xbxy4"]
-[ext_resource type="Script" path="res://scripts/lectern.gd" id="3_71gwy"]
+[ext_resource type="Script" uid="uid://dd6fiyblbanf" path="res://scripts/lectern.gd" id="3_71gwy"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_kadjp"]
 animations = [{

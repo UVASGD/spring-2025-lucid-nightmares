@@ -1,10 +1,11 @@
 [gd_scene load_steps=3 format=3 uid="uid://ck1iqje3v7oa4"]
 
-[ext_resource type="Script" path="res://scripts/game_container.gd" id="1_ectqj"]
-[ext_resource type="Script" path="res://scripts/keybind/keybind_manager.gd" id="2_a3k7e"]
+[ext_resource type="Script" uid="uid://dimen0brkt1wp" path="res://scripts/game_container.gd" id="1_ectqj"]
+[ext_resource type="Script" uid="uid://bxdhymlgmppl8" path="res://scripts/keybind/keybind_manager.gd" id="2_a3k7e"]
 
 [node name="GameContainer" type="Node2D"]
 script = ExtResource("1_ectqj")
 
 [node name="KeybindManager" type="Node" parent="."]
 script = ExtResource("2_a3k7e")
+selected_keys = Array[Dictionary]([])

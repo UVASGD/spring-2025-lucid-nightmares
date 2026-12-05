@@ -1,7 +1,7 @@
 [gd_scene load_steps=9 format=3 uid="uid://bdjtqribdal8v"]
 
-[ext_resource type="Script" path="res://scripts/camera.gd" id="1_kjsyy"]
-[ext_resource type="Script" path="res://scripts/telekinetic_selector.gd" id="2_eteo0"]
+[ext_resource type="Script" uid="uid://ocw210lv8jqv" path="res://scripts/camera.gd" id="1_kjsyy"]
+[ext_resource type="Script" uid="uid://0pt2nl5a73rl" path="res://scripts/telekinetic_selector.gd" id="2_eteo0"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4xk7l"]
 bg_color = Color(0.6, 0.6, 0.6, 0.784314)
@@ -65,9 +65,9 @@ tracks/0/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_t6y5f"]
 _data = {
-"RESET": SubResource("Animation_othxj"),
-"fadeInFromBlack": SubResource("Animation_jw8e1"),
-"fadeToBlack": SubResource("Animation_jmkre")
+&"RESET": SubResource("Animation_othxj"),
+&"fadeInFromBlack": SubResource("Animation_jw8e1"),
+&"fadeToBlack": SubResource("Animation_jmkre")
 }
 
 [node name="Camera2D" type="Camera2D" groups=["RealityObject"]]
@@ -152,7 +152,7 @@ scroll_offset = Vector2(-200, 0)
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="."]
 libraries = {
-"": SubResource("AnimationLibrary_t6y5f")
+&"": SubResource("AnimationLibrary_t6y5f")
 }
 
 [connection signal="body_entered" from="TelekineticArea" to="TelekineticArea" method="_on_telekinetic_area_body_entered"]

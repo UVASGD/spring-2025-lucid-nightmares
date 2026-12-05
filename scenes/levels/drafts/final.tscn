@@ -1,6 +1,6 @@
 [gd_scene load_steps=12 format=4 uid="uid://pvkp3cn2b6vs"]
 
-[ext_resource type="Script" path="res://scripts/level.gd" id="1_h7nh4"]
+[ext_resource type="Script" uid="uid://d1yj5fmvnc63o" path="res://scripts/level.gd" id="1_h7nh4"]
 [ext_resource type="TileSet" uid="uid://cpx6x6cdsa2yu" path="res://assets/tileset/hiddenborder/hiddenborder.tres" id="2_aqd6i"]
 [ext_resource type="TileSet" uid="uid://dbesvvhuhnn2o" path="res://assets/tileset/master_tileset.tres" id="3_onyxy"]
 [ext_resource type="Texture2D" uid="uid://dqosfsjxaaeve" path="res://assets/final-area/SpaceBg/Backgrounds/YellowStars.png" id="4_hp1a6"]

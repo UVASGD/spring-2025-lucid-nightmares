@@ -1,6 +1,6 @@
 [gd_scene load_steps=11 format=3 uid="uid://bxlcv4g7nhj3k"]
 
-[ext_resource type="Script" path="res://scripts/telekinetic_closeable_book.gd" id="1_c52s2"]
+[ext_resource type="Script" uid="uid://ca1yy2ivfl8dh" path="res://scripts/telekinetic_closeable_book.gd" id="1_c52s2"]
 [ext_resource type="PackedScene" uid="uid://df73nfep6qcjo" path="res://scenes/systems/resources/marker.tscn" id="1_pl4ui"]
 [ext_resource type="Texture2D" uid="uid://u0gepseeu0yd" path="res://assets/bookside2.png" id="2_3j4ws"]
 [ext_resource type="PackedScene" uid="uid://cxh7i4lobt6gx" path="res://scenes/systems/telekinetic_controller.tscn" id="2_p0q6k"]
@@ -40,8 +40,8 @@ tracks/0/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_27gbe"]
 _data = {
-"RESET": SubResource("Animation_rblm2"),
-"fling": SubResource("Animation_tysmc")
+&"RESET": SubResource("Animation_rblm2"),
+&"fling": SubResource("Animation_tysmc")
 }
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1vcg1"]

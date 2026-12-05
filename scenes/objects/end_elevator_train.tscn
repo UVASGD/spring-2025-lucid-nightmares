@@ -1,6 +1,6 @@
 [gd_scene load_steps=7 format=3 uid="uid://c8nxv7w5bj805"]
 
-[ext_resource type="Script" path="res://scripts/end_elevator_train.gd" id="1_rewgj"]
+[ext_resource type="Script" uid="uid://b0wi0o3m6cjcu" path="res://scripts/end_elevator_train.gd" id="1_rewgj"]
 [ext_resource type="Texture2D" uid="uid://d3k5626bf0e81" path="res://assets/train/All_Aboard.png" id="2_2h7oi"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_pujf5"]
@@ -73,8 +73,8 @@ tracks/2/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_y02tk"]
 _data = {
-"RESET": SubResource("Animation_5swuq"),
-"end": SubResource("Animation_3s4va")
+&"RESET": SubResource("Animation_5swuq"),
+&"end": SubResource("Animation_3s4va")
 }
 
 [node name="EndElevator" type="Node2D"]

@@ -1,7 +1,7 @@
 [gd_scene load_steps=9 format=4 uid="uid://buaiqsgeak5te"]
 
 [ext_resource type="TileSet" uid="uid://dbesvvhuhnn2o" path="res://assets/tileset/master_tileset.tres" id="1_b4ue4"]
-[ext_resource type="Script" path="res://scripts/fake_elevator.gd" id="1_dc5s6"]
+[ext_resource type="Script" uid="uid://bl1mts5mrwh1e" path="res://scripts/fake_elevator.gd" id="1_dc5s6"]
 [ext_resource type="Texture2D" uid="uid://ndw0v6n3v0wc" path="res://assets/elevator/elevator l3.png" id="3_21lxv"]
 [ext_resource type="Texture2D" uid="uid://bhb3bx35fuvq5" path="res://assets/mysteriousindividual.png" id="4_3t1db"]
 
@@ -137,8 +137,8 @@ tracks/5/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_k5fwp"]
 _data = {
-"RESET": SubResource("Animation_hpttk"),
-"end": SubResource("Animation_j24qo")
+&"RESET": SubResource("Animation_hpttk"),
+&"end": SubResource("Animation_j24qo")
 }
 
 [node name="FakeElevator" type="Node2D"]

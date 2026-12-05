@@ -1,6 +1,6 @@
 [gd_scene load_steps=14 format=3 uid="uid://c5fwpb217arma"]
 
-[ext_resource type="Script" path="res://scripts/free_tile.gd" id="1_lnyvo"]
+[ext_resource type="Script" uid="uid://cv8ob6o8trd7p" path="res://scripts/free_tile.gd" id="1_lnyvo"]
 [ext_resource type="Material" uid="uid://cq8o2ros437rh" path="res://assets/tileset/telekinetic_material.tres" id="2_io4cj"]
 [ext_resource type="Texture2D" uid="uid://kgq35r0efgmm" path="res://assets/tileset/library/libraryextra.png" id="3_736g3"]
 [ext_resource type="PackedScene" uid="uid://df73nfep6qcjo" path="res://scenes/systems/resources/marker.tscn" id="3_cd43f"]
@@ -33,8 +33,8 @@ tracks/0/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_2skqb"]
 _data = {
-"RESET": SubResource("Animation_pt8w3"),
-"shake": SubResource("Animation_7oswh")
+&"RESET": SubResource("Animation_pt8w3"),
+&"shake": SubResource("Animation_7oswh")
 }
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_pn0ws"]

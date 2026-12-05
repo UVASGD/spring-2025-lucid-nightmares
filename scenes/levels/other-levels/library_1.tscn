@@ -1,6 +1,6 @@
 [gd_scene load_steps=27 format=4 uid="uid://b2tbjysoih4xw"]
 
-[ext_resource type="Script" path="res://scripts/level.gd" id="1_slf5w"]
+[ext_resource type="Script" uid="uid://d1yj5fmvnc63o" path="res://scripts/level.gd" id="1_slf5w"]
 [ext_resource type="TileSet" uid="uid://cpx6x6cdsa2yu" path="res://assets/tileset/hiddenborder/hiddenborder.tres" id="2_bkp5g"]
 [ext_resource type="PackedScene" uid="uid://cwsep6ctbelnx" path="res://scenes/player.tscn" id="2_macdi"]
 [ext_resource type="PackedScene" uid="uid://xhbyfkdwudvy" path="res://scenes/objects/tween_moving_platform.tscn" id="3_tl2mn"]

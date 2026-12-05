@@ -1,6 +1,6 @@
 [gd_scene load_steps=12 format=3 uid="uid://bf1daeyvukrkg"]
 
-[ext_resource type="Script" path="res://scripts/falling_book.gd" id="1_of8i5"]
+[ext_resource type="Script" uid="uid://cgpm40hw3whrm" path="res://scripts/falling_book.gd" id="1_of8i5"]
 [ext_resource type="Texture2D" uid="uid://bne62qpt5ah80" path="res://assets/books/Big_Book_Black.png" id="2_01h62"]
 [ext_resource type="Texture2D" uid="uid://cwjhb055i7ltx" path="res://assets/books/Big_Book_Brown.png" id="3_f8sb1"]
 [ext_resource type="Texture2D" uid="uid://csxigowyd8xvs" path="res://assets/books/Big_Book_Green.png" id="4_8i1g0"]
