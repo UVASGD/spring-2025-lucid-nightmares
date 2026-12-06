@@ -16,11 +16,36 @@ script = ExtResource("1_p2cv1")
 
 [node name="KeybindLabel" parent="." instance=ExtResource("2_2xxlo")]
 text = "Press %kb again to quit to title screen"
+my_test = 0.0
 
 [node name="QuitLabel" type="Label" parent="."]
 offset_right = 40.0
 offset_bottom = 23.0
 script = ExtResource("2_q5ewv")
+PlayerDown_KEYBOARD = "-"
+PlayerDown_CONTROLLER = "-"
+PlayerJump_KEYBOARD = "-"
+PlayerJump_CONTROLLER = "-"
+PlayerLeft_KEYBOARD = "-"
+PlayerLeft_CONTROLLER = "-"
+PlayerRight_KEYBOARD = "-"
+PlayerRight_CONTROLLER = "-"
+Quit_KEYBOARD = "-"
+Quit_CONTROLLER = "-"
+ResetToCheckpoint_KEYBOARD = "-"
+ResetToCheckpoint_CONTROLLER = "-"
+TelekineticCycleBck_KEYBOARD = "-"
+TelekineticCycleBck_CONTROLLER = "-"
+TelekineticCycleFwd_KEYBOARD = "-"
+TelekineticCycleFwd_CONTROLLER = "-"
+TelekineticDown_KEYBOARD = "-"
+TelekineticDown_CONTROLLER = "-"
+TelekineticLeft_KEYBOARD = "-"
+TelekineticLeft_CONTROLLER = "-"
+TelekineticRight_KEYBOARD = "-"
+TelekineticRight_CONTROLLER = "-"
+TelekineticUp_KEYBOARD = "-"
+TelekineticUp_CONTROLLER = "-"
 
 [node name="CanvasLayer2" type="CanvasLayer" parent="."]
 layer = 2

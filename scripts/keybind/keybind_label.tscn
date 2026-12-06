@@ -5,11 +5,10 @@
 [sub_resource type="LabelSettings" id="LabelSettings_8rai2"]
 font_size = 24
 
-[node name="KeybindLabel" type="HBoxContainer" node_paths=PackedStringArray("my_test")]
+[node name="KeybindLabel" type="HBoxContainer"]
 offset_right = 186.0
 offset_bottom = 23.0
 script = ExtResource("1_2ypjv")
-my_test = [null]
 
 [node name="TextPreceeding" type="Label" parent="."]
 layout_mode = 2

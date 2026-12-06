@@ -26,7 +26,7 @@ vec2 vec2_mod(vec2 v, int m) {
 void vertex() {
 	mat4 mat = MODEL_MATRIX;
 	// Store world position of each vertex for fragment rendering.
-	mat4 mm = mat4(cround(mat[0]), cround(mat[1]), 
+	mat4 mm = mat4(cround(mat[0]), cround(mat[1]),
 				   cround(mat[2]), cround(mat[3]));
 	world_pos = VERTEX + (mm * vec4(VERTEX, 0.0, 1.0)).xy;
 	vertex_color = COLOR;
@@ -43,7 +43,7 @@ void fragment() {
 		intended_color = vertex_color;
 		secondary_color = texture_color;
 	}
-	output_color = vec4(intended_color.rgb * intensity + secondary_color.rgb * (1.0 - intensity) 
+	output_color = vec4(intended_color.rgb * intensity + secondary_color.rgb * (1.0 - intensity)
 	 - (img-1.0)/4.0*intensity,
 	 intended_color.a * vertex_color.a);
 	COLOR = output_color;
